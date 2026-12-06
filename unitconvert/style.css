@@ -1,0 +1,56 @@
+body {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    background-image: url("https://i.ibb.co/k6rhgdpZ/bg.jpg");
+    background-size: 400px;
+    background-repeat: no-repeat;
+    background-position: bottom right 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 20px 30px;
+    background-color: white;
+    border: dashed 2px black;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+input {
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+button:active {
+    background-color: rgb(232, 232, 232);
+    border: dashed 1px black;
+}
+
+.section {
+    text-align: center;
+}
+
+.header {
+    margin: 20px 20px 50px;
+    font-size: 100px;
+}
+
+.tempsection {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 24px;
+    border-style: dashed;
+
+
+}
+
+.dissection {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 24px;
+    border-style: dashed;
+
+
+}
+
+p {
+    font-size: 20px;
+}
